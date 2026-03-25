@@ -1,0 +1,25 @@
+<!-- slice() extracts a part of a string and returns the extracted part in a new string. -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Slice Method</h1>
+    <p>The extracted part of String is : </p>
+    <p id="id"></p>
+    <p id="id2"></p>
+
+    <script>
+        let movie="Dhurander";
+        let part=movie.slice(3,6);
+        let part2=movie.slice(-3);
+        document.getElementById("id").innerText=part;
+        document.getElementById("id2").innerText=part2;
+
+    </script>
+</body>
+</html>

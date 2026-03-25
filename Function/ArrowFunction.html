@@ -1,0 +1,37 @@
+<!-- Arrow Functions allow a shorter syntax for function expressions.
+
+You can skip the function keyword, the return keyword, and the curly brackets: 
+let function_name=(parameter) => "operation";
+
+const multiply=(a,b) => a*b;
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Arrow Function</h1>
+    <p id="demo"></p>
+    <script>
+        const multiply=(a,b) =>{return a*b};
+
+        let result=multiply(4,5);
+        document.getElementById("demo").innerText=result;
+    </script>
+</body>
+</html>
+
+
+<!-- Arrow Functions Are Not Declarations
+Arrow functions are always expressions and must be assigned to a variable.
+
+They cannot be used before they are defined.
+
+Example
+hello(); // Error
+
+const hello = () => "Hello"; -->

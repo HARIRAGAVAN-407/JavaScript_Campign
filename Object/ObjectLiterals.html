@@ -1,0 +1,32 @@
+<!-- An object literal is a list of property key:values inside curly braces { }.
+{firstName:"John", lastName:"Doe", age:50, eyeColor:"blue"}; -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>java Object Literals</h1>
+    <p id="demo"></p>
+
+    <script>
+
+        const employee= {
+            name : "HariRagavan",
+            age : "22",
+            company : "ChnagePond",
+            domain : "Developer"
+        }
+
+            // const employee=Object(
+            //     {
+            
+            //     }
+
+            // );
+        document.getElementById("demo").innerText= "The name is "+employee.name+" and working in : "+employee.company+" in the role " +employee.domain+" with age is "+employee.age;
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!-- JavaScript String indexOf()
+The indexOf() method returns the index (position) of the first occurrence of a string in a string, or it returns -1 if the string is not found:
+ -->
+
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+ </head>
+ <body>
+    <h1>String IndexOf </h1>
+    <p id="demo"></p>
+    <p id="demo2"></p>
+    <p id="demo3"></p>
+    <script>
+
+        let movie="Dhurander will be the Indias best box office collector";
+        let peacemaker=movie.indexOf("Indias");
+        let peacemaker2=movie.lastIndexOf("Dhurander");
+        let peacemaker3=movie.lastIndexOf("Indias",25);
+        document.getElementById("demo").innerText=peacemaker;
+        document.getElementById("demo2").innerText=peacemaker2;
+        document.getElementById("demo3").innerText=peacemaker3;
+            // Search from End-Begginning
+    </script>
+ </body>
+ </html>

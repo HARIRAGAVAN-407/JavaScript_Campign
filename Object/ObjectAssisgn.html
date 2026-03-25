@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Object assisgn</h1>
+
+    <p id="demo"></p>
+    <script>
+
+        const employee= {
+            name : "HariRagavan",
+            age : "22",
+            company : "ChnagePond",
+            domain : "Developer"
+        };
+
+
+        const employee2={name:"Ravanan"};
+
+        Object.assign(employee,employee2);
+
+        let text=Object.entries(employee);
+        document.getElementById("demo").innerText=text;
+
+    </script>
+</body>
+</html>

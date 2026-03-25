@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p>Here we are going to use day and date</p>
+    <p id="demo">Telll me "Have a Good Day" if it is  brfore 18:00</p>
+    <button type="button" onclick="Action()">click me</button>
+
+    <script>
+        function Action()
+        {
+
+        
+        if(new Date().getHours()<18)
+    {
+        document.getElementById("demo").innerText="Have a Good Day";
+    }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Function in JavaScript</h1>
+    <p id="demo"></p>
+    <p id="demo1"></p>
+    <script>
+        
+        // function movie()
+        // {
+        //     return "Dhurander1,2 is one of the best movie i ever seen";
+        // }
+
+        // function multiply(a,b)
+        // {
+        //         return a*b;
+        // }
+
+        // let bollywood=movie();
+        // let calculation=multiply(3,4);
+        // let calculation2=multiply(4,4);
+
+        // document.getElementById("demo").innerText=bollywood;
+        // document.getElementById("demo1").innerText=calculation +" "+ brcalculation2; 
+        let msg="Outside "+typeof movie_name;
+        document.getElementById("demo").innerText=msg;
+        function movie()
+        {
+            let movie_name="Dhuarnder";
+            let msg="inside "+typeof movie_name;
+            document.getElementById("demo1").innerText=msg; 
+        }
+        movie();
+    </script>
+</body>
+</html>
